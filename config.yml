@@ -1,0 +1,53 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "site"
+    label: "Сайт Rayse"
+    files:
+      - file: "data/site-data.json"
+        label: "Контакты и цены"
+        name: "site-data"
+        fields:
+          - label: "Контакты"
+            name: "contacts"
+            widget: "object"
+            fields:
+              - { label: "Телефон", name: "phone", widget: "string" }
+              - { label: "Ссылка WhatsApp", name: "whatsapp", widget: "string" }
+              - { label: "Ссылка Telegram", name: "telegram", widget: "string" }
+              - { label: "Ссылка VK", name: "vk", widget: "string" }
+              - { label: "Адрес", name: "address", widget: "string" }
+              - { label: "Часы работы", name: "hours", widget: "string" }
+
+          - label: "Цены: ногтевой сервис"
+            name: "prices.nails"
+            widget: "list"
+            fields:
+              - { label: "Название услуги", name: "name", widget: "string" }
+              - { label: "Цена", name: "value", widget: "string" }
+
+          - label: "Цены: лазерная эпиляция"
+            name: "prices.laser"
+            widget: "list"
+            fields:
+              - { label: "Название услуги", name: "name", widget: "string" }
+              - { label: "Цена", name: "value", widget: "string" }
+
+          - label: "Цены: визаж"
+            name: "prices.makeup"
+            widget: "list"
+            fields:
+              - { label: "Название услуги", name: "name", widget: "string" }
+              - { label: "Цена", name: "value", widget: "string" }
+
+          - label: "Цены: брови"
+            name: "prices.brows"
+            widget: "list"
+            fields:
+              - { label: "Название услуги", name: "name", widget: "string" }
+              - { label: "Цена", name: "value", widget: "string" }
